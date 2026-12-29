@@ -1,0 +1,14 @@
+[
+    {
+        "Service": "DNS",
+        "Status": "Stopped"
+    },
+    {
+        "Service": "DHCPServer",
+        "Status": "Running"
+    },
+    {
+        "Service": "NTDS",
+        "Status": "Running"
+    }
+]
